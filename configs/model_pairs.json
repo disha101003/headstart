@@ -1,0 +1,163 @@
+{
+  "4b-dflash": {
+    "variant": "early-packed-fusedhit-hybrid4b-latecontext30-fitted-hybridgroup64-hybridfolded16k-lightfullgpu-mixedprobe-selector-bonus",
+    "context_tap": 30,
+    "native": "pairs/4b-dflash/native",
+    "target": "upstream/Qwen--Qwen3-4B",
+    "layout": "fusion",
+    "block_size": 8,
+    "layer": 28,
+    "bonus_step": 400,
+    "probe": {
+      "lr": 3.3333333333333335e-05,
+      "margin_count": 4,
+      "calibration": "confidence"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27",
+      "4+8": "compact-live-kv+budget-4x8+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27",
+      "8+4": "compact-live-kv+budget-8x4+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27",
+      "8+8": "compact-live-kv+budget-8x8+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27",
+      "12+4": "compact-live-kv+budget-12x4+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27",
+      "12+8": "compact-live-kv+budget-12x8+compact-prepare+warm-eager-paths+direct-context-v2-commit+prepare-at-h27"
+    }
+  },
+  "4b-dflash-b16": {
+    "variant": "early-packed-kvl2-streambonus-fusedhit-nativebody-latecontext32-fitted-wholehead-fullbody-combinedkernel16k-mixedprobe-selector-bonus",
+    "context_tap": 32,
+    "native": "upstream/z-lab--Qwen3-4B-DFlash-b16",
+    "target": "upstream/Qwen--Qwen3-4B",
+    "layout": "collected",
+    "block_size": 16,
+    "layer": 28,
+    "bonus_step": 400,
+    "probe": {
+      "lr": 3.3333333333333335e-05,
+      "margin_count": 8,
+      "calibration": "confidence"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+warm-eager-paths+direct-context-v2-kv+prepare-at-h27",
+      "4+8": "compact-live-kv+budget-4x8+warm-eager-paths+direct-context-v2-kv+prepare-at-h27",
+      "8+4": "compact-live-kv+budget-8x4+warm-eager-paths+direct-context-v2-kv+prepare-at-h27",
+      "8+8": "compact-live-kv+budget-8x8+warm-eager-paths+direct-context-v2-kv+prepare-at-h27",
+      "12+4": "compact-live-kv+budget-12x4+warm-eager-paths+direct-context-v2-kv+prepare-at-h27",
+      "12+8": "compact-live-kv+budget-12x8+warm-eager-paths+direct-context-v2-kv+prepare-at-h27"
+    }
+  },
+  "4b-dspark": {
+    "variant": "early-packed-bonusquarterbank-fusedhit-paircachewrite-fulltail-observedtail2-pairfitlate30-fastbranches-packedheadfp8-fourrepair-rawkv-staticmlp-pairbonus16k-mixedprobe-selector-bonus",
+    "context_tap": 30,
+    "native": "upstream/dspark-qwen3-4b",
+    "target": "upstream/Qwen--Qwen3-4B",
+    "layout": "individual",
+    "block_size": 8,
+    "layer": 28,
+    "bonus_step": 400,
+    "probe": {
+      "lr": 3.3333333333333335e-05,
+      "margin_count": 8,
+      "calibration": "combined"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+compact-prepare+direct-context-v2-kv+prepare-at-h27",
+      "4+8": "compact-live-kv+budget-4x8+compact-prepare+direct-context-v2-kv+prepare-at-h27",
+      "8+4": "compact-live-kv+budget-8x4+compact-prepare+direct-context-v2-kv+prepare-at-h27",
+      "8+8": "compact-live-kv+budget-8x8+compact-prepare+direct-context-v2-kv+prepare-at-h27",
+      "12+4": "compact-live-kv+budget-12x4+compact-prepare+direct-context-v2-kv+prepare-at-h27",
+      "12+8": "compact-live-kv+budget-12x8+compact-prepare+direct-context-v2-kv+prepare-at-h27"
+    }
+  },
+  "8b-dflash": {
+    "variant": "early-packed-fusedhit-paircachewrite-fulltail-observedtail2-pairfitlate31-fastbranches-packedheadfp8-fourrepair-rawkv-staticmlp-pairbonus16k-groupedkv-exacttailrows-mixedprobe-selector-bonus",
+    "context_tap": 31,
+    "native": "upstream/deepseek-ai--dflash_qwen3_8b_block7",
+    "target": "upstream/Qwen--Qwen3-8B",
+    "layout": "matched",
+    "block_size": 8,
+    "layer": 29,
+    "bonus_step": 350,
+    "probe": {
+      "lr": 2.4999999999999998e-05,
+      "margin_count": 8,
+      "calibration": "position"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+gather-tile32",
+      "4+8": "compact-live-kv+budget-4x8+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+gather-tile32",
+      "8+4": "compact-live-kv+budget-8x4+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+split-prefix-graph",
+      "8+8": "compact-live-kv+budget-8x8+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+split-prefix-graph",
+      "12+4": "compact-live-kv+budget-12x4+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+split-prefix-graph",
+      "12+8": "compact-live-kv+budget-12x8+compact-prepare+prepare-at-h28+direct-context-v2-kv+warm-eager-paths+split-prefix-graph"
+    }
+  },
+  "8b-dspark": {
+    "variant": "early-packed-fusedhit-paircachewrite-pairfitprobe-pairbonus16k-pairmlp-rawkv-staticmlp-nativepackedfp8-groupedkv-mixedprobe-only",
+    "context_tap": 29,
+    "native": "upstream/deepseek-ai--dspark_qwen3_8b_block7",
+    "target": "upstream/Qwen--Qwen3-8B",
+    "layout": "matched",
+    "block_size": 8,
+    "layer": 29,
+    "bonus_step": 350,
+    "probe": {
+      "lr": 2.4999999999999998e-05,
+      "margin_count": 8,
+      "calibration": "position"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2",
+      "4+8": "compact-live-kv+budget-4x8+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2",
+      "8+4": "compact-live-kv+budget-8x4+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2+split-prefix-graph",
+      "8+8": "compact-live-kv+budget-8x8+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2",
+      "12+4": "compact-live-kv+budget-12x4+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2",
+      "12+8": "compact-live-kv+budget-12x8+dspark-markov-readout+prepare-at-h28+dspark-native-tail-2"
+    }
+  },
+  "14b-dflash": {
+    "variant": "early-packed-fusedhit-paircachewrite-fulltail-observedtail2-pairfitprobe-fastbranches-packedheadfp8-fourrepair-rawkv-staticmlp-pairbonus16k-mixedprobe-selector-bonus",
+    "context_tap": 33,
+    "native": "upstream/deepseek-ai--dflash_qwen3_14b_block7",
+    "target": "upstream/Qwen--Qwen3-14B",
+    "layout": "matched",
+    "block_size": 8,
+    "layer": 33,
+    "bonus_step": 400,
+    "probe": {
+      "lr": 3.3333333333333335e-05,
+      "margin_count": 8,
+      "calibration": "position"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32+split-prefix-graph",
+      "4+8": "compact-live-kv+budget-4x8+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32",
+      "8+4": "compact-live-kv+budget-8x4+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32+gather-tile32",
+      "8+8": "compact-live-kv+budget-8x8+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32",
+      "12+4": "compact-live-kv+budget-12x4+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32",
+      "12+8": "compact-live-kv+budget-12x8+two-tap+compact-prepare+hybrid-4+share-commit+direct-late-kv+warm-eager-paths+prepare-at-h32"
+    }
+  },
+  "14b-dspark": {
+    "variant": "early-packed-fusedhit-paircachewrite-fulltail-observedtail2-pairfitprobe-fastbranches-packedheadfp8-fourrepair-rawkv-staticmlp-exacttailrows-lastscaledmlp-pairbonus16k-mixedprobe-selector-bonus",
+    "context_tap": 33,
+    "native": "upstream/deepseek-ai--dspark_qwen3_14b_block7",
+    "target": "upstream/Qwen--Qwen3-14B",
+    "layout": "matched",
+    "block_size": 8,
+    "layer": 33,
+    "bonus_step": 350,
+    "probe": {
+      "lr": 3.3333333333333335e-05,
+      "margin_count": 8,
+      "calibration": "position"
+    },
+    "candidates": {
+      "4+4": "compact-live-kv+budget-4x4+compact-prepare+direct-context-v2-kv+prepare-at-h32",
+      "4+8": "compact-live-kv+budget-4x8+compact-prepare+direct-context-v2-kv+prepare-at-h32",
+      "8+4": "compact-live-kv+budget-8x4+compact-prepare+direct-context-v2-kv+prepare-at-h32",
+      "8+8": "compact-live-kv+budget-8x8+compact-prepare+direct-context-v2-kv+prepare-at-h32",
+      "12+4": "compact-live-kv+budget-12x4+compact-prepare+direct-context-v2-kv+prepare-at-h32",
+      "12+8": "compact-live-kv+budget-12x8+compact-prepare+direct-context-v2-kv+prepare-at-h32"
+    }
+  }
+}

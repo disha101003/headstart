@@ -1,0 +1,2 @@
+# Unified diffs use a space to represent a blank context line.
+configs/replay/*.patch whitespace=-blank-at-eol

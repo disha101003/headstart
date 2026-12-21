@@ -1,0 +1,181 @@
+{
+  "defaults": {
+    "STOCK_REJECT": "8",
+    "STOCK_BONUS": "4",
+    "STOCK_OFFSET": "0",
+    "STOCK_REPEATS": "3",
+    "STOCK_TOKEN_LIMIT": "2048",
+    "STOCK_HYBRID_TAIL": "1",
+    "STOCK_PROFILE_INPUTS": "short"
+  },
+  "suites": {
+    "gsm8k": "gsm8k",
+    "humaneval": "humaneval",
+    "math500": "math500",
+    "mbpp": "humaneval",
+    "lcb": "humaneval",
+    "mtbench": "gsm8k",
+    "aime25": "math500"
+  },
+  "profiles": {
+    "gsm8k": {
+      "4b-dflash": {
+        "packet": true,
+        "opts": {
+          "STOCK_FULL_ARM": "prompt-residual"
+        }
+      },
+      "4b-dflash-b16": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "observed-tail",
+          "STOCK_CONTEXT_TAP": "28"
+        }
+      },
+      "4b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_4B_DSPARK_ROUTE_H27": "1",
+          "STOCK_DSPARK_EARLY_TAIL": "1",
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "28"
+        }
+      },
+      "8b-dflash": {
+        "packet": true,
+        "opts": {
+          "STOCK_DIRECT_TAP": "1",
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "30"
+        }
+      },
+      "8b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_8B_DSPARK_FORECAST_H29": "1",
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      },
+      "14b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      },
+      "14b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_14B_DSPARK_FORECAST_H33": "1",
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      }
+    },
+    "humaneval": {
+      "4b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      },
+      "4b-dflash-b16": {
+        "packet": false,
+        "opts": {
+          "STOCK_B16_FIRST_H29": "1",
+          "STOCK_FULL_ARM": "observed-tail",
+          "STOCK_CONTEXT_TAP": "30"
+        }
+      },
+      "4b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_4B_DSPARK_ROUTE_H27": "1",
+          "STOCK_FIT_TAIL_CONTEXT": "1",
+          "STOCK_DSPARK_EARLY_TAIL": "1",
+          "STOCK_FULL_ARM": "observed-tail",
+          "STOCK_CONTEXT_TAP": "28"
+        }
+      },
+      "8b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "30"
+        }
+      },
+      "8b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_8B_DSPARK_FORECAST_H29": "1",
+          "STOCK_FULL_ARM": "prompt-residual"
+        }
+      },
+      "14b-dflash": {
+        "packet": true,
+        "opts": {
+          "STOCK_DIRECT_TAP": "1",
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "34"
+        }
+      },
+      "14b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_14B_DSPARK_FORECAST_H33": "1",
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      }
+    },
+    "math500": {
+      "4b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "29"
+        }
+      },
+      "4b-dflash-b16": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "prompt-residual",
+          "STOCK_CONTEXT_TAP": "28"
+        }
+      },
+      "4b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_4B_DSPARK_ROUTE_H27": "1",
+          "STOCK_DSPARK_EARLY_TAIL": "1",
+          "STOCK_FULL_ARM": "observed-tail",
+          "STOCK_CONTEXT_TAP": "28"
+        }
+      },
+      "8b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "observed-tail",
+          "STOCK_CONTEXT_TAP": "30"
+        }
+      },
+      "8b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_8B_DSPARK_FORECAST_H29": "1",
+          "STOCK_FULL_ARM": "observed-tail"
+        }
+      },
+      "14b-dflash": {
+        "packet": false,
+        "opts": {
+          "STOCK_FULL_ARM": "prompt-residual"
+        }
+      },
+      "14b-dspark": {
+        "packet": false,
+        "opts": {
+          "STOCK_14B_DSPARK_FORECAST_H33": "1",
+          "STOCK_FULL_ARM": "prompt-residual"
+        }
+      }
+    }
+  }
+}

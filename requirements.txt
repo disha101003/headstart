@@ -1,0 +1,13 @@
+# Python 3.11 dependencies for H200 evaluation. Use a CUDA-capable PyTorch build.
+torch==2.14.0
+triton==3.8.0
+transformers==5.17.0
+accelerate==1.15.0
+safetensors==0.8.0
+cuda-bindings==13.4.1
+numpy==2.4.6
+datasets==5.0.1
+huggingface-hub==1.31.0
+tokenizers==0.23.2
+psutil==7.2.2
+nvidia-ml-py==13.615.71
